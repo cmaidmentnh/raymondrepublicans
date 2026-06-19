@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Drago, Nadeau &amp; Bennett for Raymond | NH House, Rockingham District 4</title>
+<meta name="description" content="Elect Mike Drago, Brian Nadeau, and Cindy Bennett to the New Hampshire House. Three Raymond Republicans fighting to grow the New Hampshire Advantage. Vote September 8, 2026.">
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Drago, Nadeau &amp; Bennett for Raymond">
+<meta property="og:description" content="Three Raymond Republicans for the NH House. Vote for all three on September 8, 2026.">
+<meta property="og:url" content="https://raymondrepublicans.com/">
+<meta property="og:image" content="https://raymondrepublicans.com/assets/img/logo.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Drago, Nadeau &amp; Bennett for Raymond">
+<meta name="twitter:description" content="Three Raymond Republicans for the NH House. Vote for all three on September 8, 2026.">
+
+<link rel="icon" type="image/png" href="/assets/img/logo.png">
+<link rel="canonical" href="https://raymondrepublicans.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --red:#c41e3a;
+    --red-dark:#9e1730;
+    --navy:#0f1d35;
+    --navy-2:#16264a;
+    --ink:#1a2238;
+    --muted:#5b6678;
+    --paper:#f5f7fb;
+    --line:#e3e8f0;
+    --gold:#d8a23a;
+    --shadow:0 14px 40px rgba(15,29,53,.12);
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Source Sans 3',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.eyebrow,.nav-cta,.btn{font-family:'Oswald',Impact,sans-serif;letter-spacing:.5px}
+  a{color:var(--red);text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2.5px;
+    text-transform:uppercase;color:var(--red);margin-bottom:14px;
+  }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:1rem;
+    text-transform:uppercase;letter-spacing:1px;padding:14px 28px;border-radius:6px;
+    border:2px solid transparent;cursor:pointer;transition:.18s ease;white-space:nowrap;
+  }
+  .btn-red{background:var(--red);color:#fff;border-color:var(--red)}
+  .btn-red:hover{background:var(--red-dark);border-color:var(--red-dark);transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:#fff;color:var(--navy);border-color:#fff}
+  .btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .btn-navy:hover{background:var(--navy-2);transform:translateY(-2px)}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:50;background:rgba(15,29,53,.97);
+    backdrop-filter:blur(8px);border-bottom:3px solid var(--red);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .nav-logo img{height:46px;width:auto;background:#fff;padding:6px 10px;border-radius:6px}
+  .nav-links{display:flex;align-items:center;gap:30px;list-style:none}
+  .nav-links a{
+    color:#eaf0fb;font-weight:600;font-size:.98rem;text-transform:uppercase;
+    letter-spacing:.6px;font-family:'Oswald',sans-serif;
+  }
+  .nav-links a:hover{color:#fff;border-bottom:2px solid var(--red);padding-bottom:2px}
+  .nav-cta{margin-left:6px}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .menu-btn span{display:block;width:26px;height:3px;background:#fff;margin:5px 0;border-radius:2px;transition:.2s}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1100px 500px at 80% -10%, rgba(196,30,58,.30), transparent 60%),
+      linear-gradient(160deg,#0c1730 0%, var(--navy) 55%, #16264a 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;opacity:.06;pointer-events:none;
+    background-image:radial-gradient(#fff 1.4px, transparent 1.6px);
+    background-size:26px 26px;
+  }
+  .hero-inner{
+    position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+    gap:48px;align-items:center;padding:72px 0 84px;
+  }
+  .hero .eyebrow{color:#ffb8c4}
+  .vote-banner{
+    display:inline-flex;align-items:center;gap:10px;background:var(--red);
+    color:#fff;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:1px;
+    text-transform:uppercase;font-size:.92rem;padding:8px 18px;border-radius:40px;margin-bottom:22px;
+  }
+  .vote-banner b{font-weight:700}
+  .hero h1{
+    font-size:clamp(2.5rem,5.2vw,4.1rem);line-height:1.02;font-weight:700;
+    text-transform:uppercase;margin-bottom:18px;
+  }
+  .hero h1 .red{color:#ff5573;-webkit-text-stroke:0}
+  .hero p.lede{font-size:1.2rem;color:#cdd7ea;max-width:34rem;margin-bottom:30px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+
+  /* hero candidate trio */
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .trio figure{
+    background:#fff;border-radius:12px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid rgba(255,255,255,.5);
+  }
+  .trio .ph{aspect-ratio:3/4;overflow:hidden;background:#dfe5ef}
+  .trio .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .trio figcaption{padding:10px 6px;text-align:center}
+  .trio figcaption b{
+    display:block;font-family:'Oswald',sans-serif;color:var(--navy);
+    font-size:1rem;text-transform:uppercase;letter-spacing:.4px;
+  }
+  .trio figcaption span{font-size:.74rem;color:var(--muted);text-transform:uppercase;letter-spacing:.6px}
+
+  /* ---------- Advantage strip ---------- */
+  .strip{background:var(--red);color:#fff;text-align:center;padding:30px 0}
+  .strip p{
+    font-family:'Oswald',sans-serif;font-size:clamp(1.15rem,2.4vw,1.6rem);
+    font-weight:500;text-transform:uppercase;letter-spacing:1px;
+  }
+
+  /* ---------- Sections ---------- */
+  section.block{padding:84px 0}
+  .section-head{text-align:center;max-width:46rem;margin:0 auto 52px}
+  .section-head h2{
+    font-size:clamp(2rem,4vw,2.9rem);text-transform:uppercase;color:var(--navy);
+    line-height:1.05;margin-bottom:14px;
+  }
+  .section-head p{color:var(--muted);font-size:1.1rem}
+  .bg-paper{background:var(--paper)}
+
+  /* candidate cards */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.2s;
+  }
+  .card:hover{transform:translateY(-4px)}
+  .card .photo{aspect-ratio:4/5;overflow:hidden;background:#dfe5ef}
+  .card .photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
+  .card .body{padding:26px 24px 28px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:1.6rem;text-transform:uppercase;color:var(--navy);line-height:1}
+  .card .slogan{
+    color:var(--red);font-family:'Oswald',sans-serif;font-weight:600;font-size:.92rem;
+    text-transform:uppercase;letter-spacing:.8px;margin:6px 0 4px;
+  }
+  .card .role{font-size:.92rem;color:var(--muted);font-weight:600;margin-bottom:14px}
+  .card p.bio{font-size:.98rem;color:#3c465c;margin-bottom:18px}
+  .card .creds{list-style:none;margin:0 0 20px;display:flex;flex-wrap:wrap;gap:6px}
+  .card .creds li{
+    font-size:.72rem;font-weight:700;letter-spacing:.4px;text-transform:uppercase;
+    background:#fdeef1;color:var(--red-dark);border:1px solid #f4c9d3;
+    padding:4px 9px;border-radius:20px;
+  }
+  .card .actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:10px}
+  .card .actions .btn{padding:11px 18px;font-size:.86rem}
+  .card .actions a.text{
+    align-self:center;font-family:'Oswald',sans-serif;font-weight:600;font-size:.86rem;
+    text-transform:uppercase;letter-spacing:.6px;color:var(--navy);
+  }
+  .card .actions a.text:hover{color:var(--red)}
+
+  /* ---------- Get involved ---------- */
+  .involve{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:start}
+  .involve .pitch h2{font-size:clamp(2rem,4vw,2.8rem);text-transform:uppercase;color:var(--navy);line-height:1.05;margin-bottom:16px}
+  .involve .pitch p{color:var(--muted);font-size:1.08rem;margin-bottom:22px}
+  .donate-box{
+    background:var(--navy);color:#fff;border-radius:14px;padding:30px;box-shadow:var(--shadow);
+  }
+  .donate-box h3{font-size:1.5rem;text-transform:uppercase;margin-bottom:8px}
+  .donate-box p{color:#c4cee0;margin-bottom:20px;font-size:.98rem}
+  form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  form label{display:block;font-weight:600;font-size:.9rem;margin-bottom:6px;color:var(--ink)}
+  form input,form textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:8px;
+    font:inherit;font-size:1rem;background:#fbfcfe;margin-bottom:18px;
+  }
+  form input:focus,form textarea:focus{outline:2px solid var(--red);border-color:var(--red)}
+  fieldset{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:20px}
+  fieldset legend{font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.5px;color:var(--navy);padding:0 8px}
+  .checks{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+  .checks label{display:flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;margin:0;color:#3c465c;cursor:pointer}
+  .checks input{width:auto;margin:0;accent-color:var(--red)}
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px;box-shadow:var(--shadow)}
+  .form-note{font-size:.82rem;color:var(--muted);margin-top:4px}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy);color:#aeb9cf;padding:54px 0 30px;text-align:center}
+  footer .flogo{height:54px;width:auto;margin:0 auto 22px;background:#fff;padding:8px 14px;border-radius:8px}
+  footer .fnav{list-style:none;display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin-bottom:26px}
+  footer .fnav a{color:#dbe3f2;font-family:'Oswald',sans-serif;text-transform:uppercase;font-size:.9rem;letter-spacing:.6px}
+  footer .fnav a:hover{color:#fff}
+  .disclaimer{font-size:.82rem;color:#8694b0;max-width:40rem;margin:0 auto 10px;border-top:1px solid rgba(255,255,255,.1);padding-top:22px}
+  .copyright{font-size:.78rem;color:#6c7a96}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:920px){
+    .hero-inner{grid-template-columns:1fr;gap:40px;padding:54px 0 64px}
+    .cards{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+    .involve{grid-template-columns:1fr;gap:34px}
+  }
+  @media (max-width:760px){
+    .menu-btn{display:block}
+    .nav-links{
+      position:absolute;top:74px;left:0;right:0;background:var(--navy);
+      flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 20px;
+      border-bottom:3px solid var(--red);display:none;
+    }
+    .nav-links.open{display:flex}
+    .nav-links li{width:100%;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav-cta{margin:12px 0 0}
+    form .row{grid-template-columns:1fr}
+    .checks{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header>
+  <div class="wrap nav">
+    <a class="nav-logo" href="#top" aria-label="Drago, Nadeau &amp; Bennett for Raymond">
+      <img src="/assets/img/logo.png" alt="Drago Nadeau &amp; Bennett for Raymond">
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#candidates">Candidates</a></li>
+      <li><a href="#involved">Get Involved</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li class="nav-cta"><a class="btn btn-red" href="https://secure.winred.com/friends-of-mike-drago/donate-today" target="_blank" rel="noopener">Donate</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <div class="vote-banner">🗳️ Vote Tuesday, <b>September&nbsp;8,&nbsp;2026</b></div>
+      <h1>On September 8,<br>Vote <span class="red">All Three</span></h1>
+      <p class="lede">Mike Drago, Brian Nadeau, and Cindy Bennett are three Raymond Republicans running for the New Hampshire House in Rockingham District&nbsp;4 — fighting to grow the New Hampshire Advantage.</p>
+      <div class="hero-cta">
+        <a class="btn btn-red" href="https://secure.winred.com/friends-of-mike-drago/donate-today" target="_blank" rel="noopener">Donate Today</a>
+        <a class="btn btn-ghost" href="#involved">Get Involved</a>
+      </div>
+    </div>
+    <div class="trio" aria-label="The candidates">
+      <figure>
+        <div class="ph"><img src="/assets/img/drago.jpg" alt="Mike Drago"></div>
+        <figcaption><b>Drago</b><span>NH House</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="/assets/img/nadeau.jpg" alt="Brian Nadeau"></div>
+        <figcaption><b>Nadeau</b><span>NH House</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="/assets/img/bennett.jpg" alt="Cindy Bennett"></div>
+        <figcaption><b>Bennett</b><span>NH House</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ADVANTAGE STRIP ============ -->
+<div class="strip">
+  <div class="wrap"><p>Lower taxes • Parental rights • Limited government • Liberty for the Live Free or Die State</p></div>
+</div>
+
+<!-- ============ CANDIDATES ============ -->
+<section class="block bg-paper" id="candidates">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Your Three Republican Candidates</span>
+      <h2>Meet the Team</h2>
+      <p>Three neighbors, one mission: defending the freedoms that make New Hampshire special. Vote for all three in Rockingham District&nbsp;4.</p>
+    </div>
+    <div class="cards">
+
+      <!-- DRAGO -->
+      <article class="card">
+        <div class="photo"><img src="/assets/img/drago.jpg" alt="Mike Drago"></div>
+        <div class="body">
+          <h3>Mike Drago</h3>
+          <div class="slogan">Restoring Liberty &amp; Limited Government</div>
+          <div class="role">Small business owner • House Labor Committee • Homeschool father of five</div>
+          <p class="bio">A small business owner of nearly 20 years, Mike ran for office after watching freedoms stripped away in the name of public safety. His goal: restore the rights and liberty of the people and get government out of the way so families and businesses can flourish.</p>
+          <ul class="creds">
+            <li>AFP Endorsed</li>
+            <li>NH Liberty Alliance</li>
+            <li>HRA 99.1%</li>
+            <li>Rebuild NH A+</li>
+            <li>CPAC 100%</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-navy" href="https://mikedragonh.com" target="_blank" rel="noopener">His Site</a>
+            <a class="btn btn-red" href="https://secure.winred.com/friends-of-mike-drago/donate-today" target="_blank" rel="noopener">Donate</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- NADEAU -->
+      <article class="card">
+        <div class="photo"><img src="/assets/img/nadeau.jpg" alt="Brian Nadeau"></div>
+        <div class="body">
+          <h3>Brian Nadeau</h3>
+          <div class="slogan">Raymond's Voice in Concord</div>
+          <div class="role">Army veteran • Mechanic, welder &amp; laser tech • NRA life member</div>
+          <p class="bio">Brian spent his career serving others — first in the Army, then in the trades. A Raymond father and grandfather, he draws strength from faith and family and will bring a strong moral compass to the State House to protect individual freedoms and stand up for working families.</p>
+          <ul class="creds">
+            <li>U.S. Army Veteran</li>
+            <li>NRA Life Member</li>
+            <li>Raymond Resident</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-navy" href="https://briannadeau.com" target="_blank" rel="noopener">His Site</a>
+            <a class="text" href="#involved">Get Involved →</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- BENNETT -->
+      <article class="card">
+        <div class="photo"><img src="/assets/img/bennett.jpg" alt="Cindy Bennett"></div>
+        <div class="body">
+          <h3>Cindy Bennett</h3>
+          <div class="slogan">Your Voice, Your Values</div>
+          <div class="role">Math teacher • Homeschool mom of thirteen • Former NH State Rep</div>
+          <p class="bio">A math teacher and mother of thirteen, Cindy has served on the school board, as a Library Trustee, and in the New Hampshire House. A principled conservative, she's a strong advocate for parental rights, low taxes, and limited government — because parents, not bureaucracies, should guide their children.</p>
+          <ul class="creds">
+            <li>Former NH State Rep</li>
+            <li>Parental Rights</li>
+            <li>School Board</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-navy" href="https://sites.winthehouse.gop/site/cindy-l-bennett" target="_blank" rel="noopener">Her Site</a>
+            <a class="text" href="#involved">Get Involved →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ GET INVOLVED ============ -->
+<section class="block" id="involved">
+  <div class="wrap involve">
+    <div class="pitch">
+      <span class="eyebrow">Join the Team</span>
+      <h2>Help Send All Three to Concord</h2>
+      <p>This is a grassroots, neighbor-to-neighbor campaign. Whether you can put up a yard sign, host a house party, knock doors, or chip in a few dollars — every bit helps grow the New Hampshire Advantage in Raymond.</p>
+      <div class="donate-box" id="contact">
+        <h3>Chip In</h3>
+        <p>Your contribution fuels signs, mailers, and door-knocking across Rockingham District&nbsp;4. Every dollar makes a difference.</p>
+        <a class="btn btn-red" href="https://secure.winred.com/friends-of-mike-drago/donate-today" target="_blank" rel="noopener">Donate via WinRed</a>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <h3 style="font-family:'Oswald',sans-serif;color:var(--navy);text-transform:uppercase;font-size:1.5rem;margin-bottom:6px;">Get In Touch</h3>
+      <p style="color:var(--muted);margin-bottom:22px;">Tell us how you'd like to help and we'll be in touch.</p>
+      <form id="contactForm">
+        <div class="row">
+          <div><label for="name">Name</label><input id="name" name="name" type="text" required></div>
+          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+        </div>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+        <fieldset>
+          <legend>I'd like to…</legend>
+          <div class="checks">
+            <label><input type="checkbox" name="interest" value="Meet the candidates"> Meet the candidates</label>
+            <label><input type="checkbox" name="interest" value="Request a yard sign"> Request a yard sign</label>
+            <label><input type="checkbox" name="interest" value="Host a house party"> Host a house party</label>
+            <label><input type="checkbox" name="interest" value="Volunteer"> Volunteer</label>
+            <label><input type="checkbox" name="interest" value="Other"> Something else</label>
+          </div>
+        </fieldset>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="3" placeholder="Optional"></textarea>
+        <button class="btn btn-red" type="submit" style="width:100%;justify-content:center;">Send Message</button>
+        <p class="form-note">We'll never share your information.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="/assets/img/logo.png" alt="Drago Nadeau &amp; Bennett for Raymond">
+    <ul class="fnav">
+      <li><a href="#candidates">Candidates</a></li>
+      <li><a href="#involved">Get Involved</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://secure.winred.com/friends-of-mike-drago/donate-today" target="_blank" rel="noopener">Donate</a></li>
+    </ul>
+    <p class="disclaimer">Paid for by Friends of Mike Drago, 8 Francesca Drive, Raymond, NH 03077.</p>
+    <p class="copyright">© 2026 Drago, Nadeau &amp; Bennett for Raymond. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // Mobile nav toggle
+  var mb = document.getElementById('menuBtn'), nl = document.getElementById('navLinks');
+  mb.addEventListener('click', function(){ nl.classList.toggle('open'); });
+  nl.addEventListener('click', function(e){ if(e.target.tagName === 'A') nl.classList.remove('open'); });
+
+  // Contact form -> email (no-backend default). Swap CONTACT_EMAIL or wire a POST endpoint as needed.
+  var CONTACT_EMAIL = 'info@raymondrepublicans.com';
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var f = e.target;
+    var interests = Array.from(f.querySelectorAll('input[name="interest"]:checked')).map(function(c){return c.value;});
+    var body =
+      'Name: ' + f.name.value + '\n' +
+      'Email: ' + f.email.value + '\n' +
+      'Phone: ' + (f.phone.value || '—') + '\n' +
+      'Interested in: ' + (interests.join(', ') || '—') + '\n\n' +
+      (f.message.value || '');
+    var href = 'mailto:' + CONTACT_EMAIL +
+      '?subject=' + encodeURIComponent('Raymond Republicans — Get Involved') +
+      '&body=' + encodeURIComponent(body);
+    window.location.href = href;
+  });
+</script>
+</body>
+</html>
