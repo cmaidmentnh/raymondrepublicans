@@ -381,6 +381,10 @@
         </div>
         <label for="email">Email</label>
         <input id="email" name="email" type="email" required>
+        <label style="display:flex;gap:8px;align-items:flex-start;font-size:.85rem;line-height:1.45;margin:14px 0;font-weight:normal;">
+          <input type="checkbox" id="sms_opt_in" name="sms_opt_in" value="true" style="width:16px;height:16px;margin-top:2px;flex-shrink:0;">
+          <span>I agree to receive recurring text messages from the Raymond Republicans and the Committee to Elect House Republicans about campaign updates, events, volunteer opportunities, and election reminders. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See our <a href="https://electhouserepublicans.com/privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="https://electhouserepublicans.com/terms" target="_blank" rel="noopener">Terms</a>.</span>
+        </label>
         <fieldset>
           <legend>I'd like to…</legend>
           <div class="checks">
@@ -436,7 +440,32 @@
     var href = 'mailto:' + CONTACT_EMAIL +
       '?subject=' + encodeURIComponent('Raymond Republicans — Get Involved') +
       '&body=' + encodeURIComponent(body);
-    window.location.href = href;
+
+    var parts = (f.name.value || '').trim().split(/\s+/);
+    var btn = f.querySelector('[type="submit"]');
+    if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent; btn.textContent = 'Sending…'; }
+
+    fetch('https://actioncenter.winthehouse.gop/api/embed/signup/19', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        first_name: parts[0] || '',
+        last_name: parts.slice(1).join(' '),
+        email: f.email.value,
+        phone: f.phone.value || '',
+        sms_opt_in: !!(f.querySelector('[name="sms_opt_in"]') || {}).checked,
+        sms_opt_in_source: 'raymondrepublicans.com',
+        source: 'raymondrepublicans.com',
+        tags: ['Raymond Republicans'].concat(interests)
+      })
+    }).then(function (r) { return r.json(); })
+      .then(function () {
+        f.innerHTML = '<p style="padding:18px 0;font-size:1.05rem;">' +
+          'Thank you — we\'ve got your details and will be in touch.</p>';
+      })
+      .catch(function () {
+        window.location.href = href;   // CRM unreachable: fall back to email
+      });
   });
 </script>
 </body>
