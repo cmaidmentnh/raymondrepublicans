@@ -397,7 +397,7 @@
         </fieldset>
         <label for="message">Message</label>
         <textarea id="message" name="message" rows="3" placeholder="Optional"></textarea>
-        <button class="btn btn-red" type="submit" style="width:100%;justify-content:center;">Send Message</button>
+        <button class="btn btn-red" type="submit" data-human style="width:100%;justify-content:center;">Send Message</button>
         <p class="form-note">We'll never share your information.</p>
       </form>
     </div>
@@ -419,6 +419,7 @@
   </div>
 </footer>
 
+<script src="https://actioncenter.winthehouse.gop/embed/check.js?list=19"></script>
 <script>
   // Mobile nav toggle
   var mb = document.getElementById('menuBtn'), nl = document.getElementById('navLinks');
@@ -459,7 +460,13 @@
         tags: ['Raymond Republicans'].concat(interests)
       })
     }).then(function (r) { return r.json(); })
-      .then(function () {
+      .then(function (d) {
+        if (d.error) {
+          f.insertAdjacentHTML('beforeend', '<p role="status" style="margin-top:12px"></p>');
+          f.lastElementChild.textContent = d.error;
+          btn.disabled = !!d.held; btn.textContent = btn.dataset.label;
+          return;
+        }
         f.innerHTML = '<p style="padding:18px 0;font-size:1.05rem;">' +
           'Thank you — we\'ve got your details and will be in touch.</p>';
       })
